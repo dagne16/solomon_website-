@@ -15,11 +15,11 @@ const SITE={
  graph:[10,720,30,25,45,730,255,160,285,75,70,75,240,530,135,105,205,100,105,330,970],
  // Contact details (the phone, email and Telegram buttons everywhere use these)
  phone:'+251 91 069 4202',
- email:'sol16@gmail.com',
+ email:'Solomontibebu6942@gmail.com',
  telegram:'Solomonious',
  instagram:'https://www.instagram.com/mikesolo.jr/',
  facebook:'https://facebook.com/',
- tiktok:'https://tiktok.com/',
+ tiktok:'https://www.tiktok.com/@solojr101',
  year:'auto',  // footer year: 'auto' or a number such as 2026
  intro:true     // fog opening on Home: true = on, false = off
 };
